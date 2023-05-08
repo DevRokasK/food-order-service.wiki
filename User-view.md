@@ -27,6 +27,21 @@ Kiekvienoje kortelėje pateiktas atsiliepimo autorius ir jo parašytas atsiliepi
 
 ![paveikslas](https://user-images.githubusercontent.com/45931960/236874924-552f8485-5362-4ca5-a716-d1cffd4914b1.png)
 
+Paspaudus „Go Back“ mygtuką (jis yra tiek meniu patiekalų, tiek atsiliepimų apie restoraną puslapiuose), naudotojas yra grąžinamas į restoranų puslapį. 
 
-Naudotojui paspaudus „Go Back“ mygtuką, jis yra grąžinamas į restoranų puslapį. 
+### Restaurants
+Paspaudus „Sort A-Z“ mygtuką, restoranai surikiuojami abėcėlės tvarka. 
+
+![paveikslas](https://user-images.githubusercontent.com/45931960/236876714-83295a1b-cf62-4758-8a15-fcdfb8643bd2.png)
+
+Įrašius paieškos laukelyje žodį, pagal kurį naudotojui siūlomi restoranai, bei paspaudus „Search“ mygtuką, naudotojui užkraunamas sąrašas restoranų, kurių aprašymuose yra nurodytas žodis. 
+
+![paveikslas](https://user-images.githubusercontent.com/45931960/236878146-27c3919d-27c2-44e1-aa9f-b1719070542a.png)
+
+Paspaudus „FoodFast“ pavadinimą ar logotipą, naudotojas grąžinamas į pagrindinį puslapį.
+
+![paveikslas](https://user-images.githubusercontent.com/45931960/236878382-be185d5c-a2f6-401e-8d95-11e69c7c174f.png)
+
+
+
 
