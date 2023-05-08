@@ -23,7 +23,7 @@ Paspaudus „Reviews“ mygtuką, atidaromas atsiliepimų apie restoraną sąra�
 
 ![paveikslas](https://user-images.githubusercontent.com/45931960/236871427-66698361-7795-4b33-af9a-4c42b310ee7f.png)
 
-Kiekvienoje kortelėje pateiktas atsiliepimo autorius ir jo parašytas atsiliepimas. Norint pridėti naują atsiliepimą, reikia spausti „Add a review“ mygtuką. Atsidariusioje formoje reikia įvesti naudotojo vardą ir pavardę bei „Add review“ mygtuką. Nusprendus atsiliepimo nepridėti, reikia spausti „Cancel“ mygtuką.
+Kiekvienoje kortelėje pateiktas atsiliepimo autorius ir jo parašytas atsiliepimas. Norint pridėti naują atsiliepimą, reikia spausti „Add a review“ mygtuką. Atsidariusioje formoje reikia įvesti naudotojo vardą ir pavardę, patį atsiliepimą bei „Add review“ mygtuką. Nusprendus atsiliepimo nepridėti, reikia spausti „Cancel“ mygtuką.
 
 ![paveikslas](https://user-images.githubusercontent.com/45931960/236874924-552f8485-5362-4ca5-a716-d1cffd4914b1.png)
 
