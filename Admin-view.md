@@ -1,4 +1,4 @@
-## Admin view
+## Administratoriaus langas
 Paspaudus "Admin view" mygtuką atidaromas visų restoranų sąrašas. 
 ![image](https://user-images.githubusercontent.com/95088250/236846139-723f7b7e-a2e3-4930-a04c-d82111afea32.png)
 ### Administratoriui leidžiama:
