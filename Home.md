@@ -1,0 +1,5 @@
+## FoodFast projektas
+Mūsų komandos projektas – „FoodFast“. Šios sistemos tikslas yra suteikti žmonėms greitą, kokybišką ir draugišką naudotojui maisto užsakymo paslaugų teikimą. Iš atrinktų maisto tiekėjų sąrašo klientas atlieka norimą užsakymą, pasirenka norimą pristatymo adresą ir patogiausiu būdu atsiskaito už paslaugas. Realizuota grafinė naudotojo sąsaja bus paprasta ir intuityvi. Prisijungus prie sistemos siūloma iš karto pasirinkti restoraną pagal kategoriją greitesniam išsirinkimo procesui. Kadangi „FoodFast“ orientuojasi į draugiškumą naudotojui, šioje sistemoje bus įrengta efektyvi tiek restorano, tiek maisto pristatymo paslaugų kokybės vertinimo skiltis. Naudotojas gali palikti, redaguoti, pašalinti savo atsiliepimus apie restoranus ir pristatymą bei peržiūrėti kitų naudotojų paliktus įvertinimus. Be to, klientams suteikiama galimybė individualizuoti savo pasirinktus patiekalus paliekant komentarą virtuvei. Taip siekiama atsižvelgti į kiekvieno naudotojo poreikius.
+
+
+Nuorodos:
