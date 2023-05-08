@@ -1,4 +1,4 @@
-## Restaurants
+## User view
 Paspaudus mygtuką „Restaurants“, atidaromas naudotojams matomų restoranų sąrašas. Restoranų sąrašas atvaizduotas kortelėmis, kiekvienoje iš jų - po restoraną.
 
 ![paveikslas](https://user-images.githubusercontent.com/45931960/236854048-3a2deda2-bb26-4769-9ee0-2f4abf54e485.png)
