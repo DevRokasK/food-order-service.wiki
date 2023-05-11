@@ -1,4 +1,4 @@
-## Komandos nariai ir jų rolės:
+### Komandos nariai ir jų rolės:
 
 ### Patricija Borovska – Developer / Scrum master
 ### Rokas Kašinskas – Developer / Tech lead
