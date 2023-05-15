@@ -1,27 +1,27 @@
 ## User view: mygtukas „Restaurants“
 Paspaudus mygtuką „Restaurants“, atidaromas naudotojams matomų restoranų sąrašas. Restoranų sąrašas atvaizduotas kortelėmis, kiekvienoje iš jų - po restoraną.
 
-![paveikslas](https://user-images.githubusercontent.com/45931960/236854048-3a2deda2-bb26-4769-9ee0-2f4abf54e485.png)
+<img width="1275" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/7f0bb03b-d0f7-4c09-9b75-ff324e3b7bd8">
 
 Kortelėje yra informacija apie restoraną: jo pavadinimas, aprašymas, darbo laikas bei telefono numeris. Po pateikta informacija yra du mygtukai: „Menu“ ir „Reviews“. 
 
 ### Menu
 Paspaudus „Menu“ mygtuką, atidaromas restorano patiekalų sąrašas, atvaizduotas kortelėmis.
 
-![paveikslas](https://user-images.githubusercontent.com/45931960/236855829-4e1691ad-27a3-41fe-8f4f-fd1400b5baf7.png)
+<img width="1278" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/1064e4a0-e055-429b-b794-307a8030f371">
 
-Kiekvienoje kortelėje pateikta informacija apie patiekalą: jo pavadinimas, kaina, dydis ir įpakavimas. Kortelėje taip pat yra mygtukas „Add to Order“, kurį paspaudus viršuje atsiranda mygtukas „Check Order“.
+Kiekvienoje kortelėje pateikta informacija apie patiekalą: jo pavadinimas, kaina, dydis ir įpakavimas. Kortelėje taip pat yra mygtukas „Add to Order“, kurį paspaudus viršuje atsiranda mygtukas „Check Order“. Paspaudus mygtuką „Cancel Order“ – suformuoto užsakymo duomenys yra pašalinami.
 
-![paveikslas](https://user-images.githubusercontent.com/45931960/236856922-9448fd38-8294-4039-bc7a-d8370747c14e.png)
+<img width="1277" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/394a6a39-fc6e-4dac-8ca9-fd4366fa7abd">
 
 Paspaudus „Check Order“ mygtuką, naudotojas gali matyti, kokie patiekalai sudaro jo užsakymą, informaciją apie juos, restorano, iš kurio surenkamas užsakymas, pavadinimą bei užsakymo kainą.
 
-![paveikslas](https://user-images.githubusercontent.com/45931960/236869367-1a77e344-0d76-47db-8950-103bc645e4ee.png)
+<img width="1275" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/9c1820fe-1ac0-48fa-85ab-fd7fe045b5b5">
 
 ### Reviews
 Paspaudus „Reviews“ mygtuką, atidaromas atsiliepimų apie restoraną sąrašas, atvaizduotas kortelėmis.
 
-![paveikslas](https://user-images.githubusercontent.com/45931960/236871427-66698361-7795-4b33-af9a-4c42b310ee7f.png)
+<img width="1276" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/95e6a184-42cb-4889-88df-ccca6ab70105">
 
 Kiekvienoje kortelėje pateiktas atsiliepimo autorius ir jo parašytas atsiliepimas. Norint pridėti naują atsiliepimą, reikia spausti „Add a review“ mygtuką. Atsidariusioje formoje reikia įvesti naudotojo vardą ir pavardę, patį atsiliepimą bei „Add review“ mygtuką. Nusprendus atsiliepimo nepridėti, reikia spausti „Cancel“ mygtuką.
 
@@ -32,11 +32,11 @@ Paspaudus „Go Back“ mygtuką (jis yra tiek meniu patiekalų, tiek atsiliepim
 ### Restaurants
 Paspaudus „Sort A-Z“ mygtuką, restoranai surikiuojami abėcėlės tvarka. 
 
-![paveikslas](https://user-images.githubusercontent.com/45931960/236876714-83295a1b-cf62-4758-8a15-fcdfb8643bd2.png)
+<img width="1279" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/0d3b00ec-fb47-4f26-9b94-0840d59e6d6f">
 
 Įrašius paieškos laukelyje žodį, pagal kurį naudotojui siūlomi restoranai, bei paspaudus „Search“ mygtuką, naudotojui užkraunamas sąrašas restoranų, kurių aprašymuose yra nurodytas žodis. 
 
-![paveikslas](https://user-images.githubusercontent.com/45931960/236878146-27c3919d-27c2-44e1-aa9f-b1719070542a.png)
+<img width="1276" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/2b5c3213-958f-43ca-828d-b04b4e8c0e35">
 
 Paspaudus „FoodFast“ pavadinimą ar logotipą, naudotojas grąžinamas į pagrindinį puslapį.
 
