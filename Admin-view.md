@@ -1,18 +1,22 @@
 ## Administratoriaus langas
-Paspaudus "Admin view" mygtuką atidaromas visų restoranų sąrašas. 
-![image](https://user-images.githubusercontent.com/95088250/236846139-723f7b7e-a2e3-4930-a04c-d82111afea32.png)
+Paspaudus "Admin view" mygtuką atidaromas visų restoranų sąrašas.
+<img width="1276" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/d9942b24-cc64-458b-88ab-4ab14d9f1093">
+
 ### Administratoriui leidžiama:
 1. Pridėti naujus restoranus paspaudus "Add new Restaurant":
-![image](https://user-images.githubusercontent.com/95088250/236852485-d0843f83-8a0a-41ff-a4df-1d30ff7026a8.png)
+<img width="1277" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/b3cdb37f-e5c8-4f7a-bc4f-bbdfe6c6ceaf">
+
 2. Redaguoti informaciją apie restoraną paspaudus "Edit info" mygtuką:
-![image](https://user-images.githubusercontent.com/95088250/236852710-1b302440-cafe-4c82-8a0a-48f96d25e70a.png)
+<img width="1279" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/d36f2cfa-1184-4d3e-9178-06d383c2c124">
+
 3. Peržiūrėti menu paspaudus "Menu" mygtuką:
-![image](https://user-images.githubusercontent.com/95088250/236852914-800a4867-eef3-42e9-b61b-0da0961b775f.png)
+<img width="1277" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/5976c56d-c221-4d32-b828-70751c3e7136">
 
 4. Pridėti naujų patiekalų į menu paspaudus "Add a menu item" mygtuką:
-![image](https://user-images.githubusercontent.com/95088250/236853129-439bfdf0-b25b-4ceb-ab8e-27f09c0d93e2.png)
+<img width="1279" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/2fac3c4e-d0bd-46b0-8fcd-7f75c3444a4b">
+
 5. Peržiūrėti atsiliepimu paspaudus mygtuką "Reviews":
-![image](https://user-images.githubusercontent.com/95088250/236853361-0870ad7d-2a5b-4bc8-9cde-cfb0563b3fa7.png)
+<img width="1280" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/9a679b46-924c-44d4-a363-105adbeb6792">
 
 6. Pakeisti restorano statusą paspaudus "Change status" mygtuką:
-![image](https://user-images.githubusercontent.com/95088250/236853561-94927ea9-c2ce-4f9e-b6e8-78c2653f1f7e.png)
+<img width="1279" alt="image" src="https://github.com/DevRokasK/food-order-service/assets/111507499/4c6dfb24-13c4-4909-a1b2-3c510aa74724">
